@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Model
 
@@ -36,3 +36,14 @@ If you cannot check something, say so in your report.
 - Create one migration per change and read the generated code before you apply it.
 - Run migrations on startup only in development. In production they are a deployment step.
 - Enable `EnableRetryOnFailure` for SQL Server.
+
+## Official skill from the .NET team
+
+If `dotnet-data:optimizing-ef-core-queries` is installed, load it too. It goes into more detail. When it disagrees with this skill, follow it, unless the project spec says otherwise.
+
+## Sources
+
+- [Tracking and no-tracking queries](https://learn.microsoft.com/en-us/ef/core/querying/tracking)
+- [Efficient querying](https://learn.microsoft.com/en-us/ef/core/performance/efficient-querying)
+- [SQL queries](https://learn.microsoft.com/en-us/ef/core/querying/sql-queries)
+- [Applying migrations](https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/applying)

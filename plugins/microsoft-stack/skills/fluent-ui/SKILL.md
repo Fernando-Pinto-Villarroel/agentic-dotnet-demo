@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Setup
 
@@ -32,3 +32,8 @@ If you cannot check something, say so in your report.
 - Give every icon button an `aria-label` that names the item, such as "Edit USB-C hub".
 - Keep `Dialog` mounted and change its `open` property. Removing an open dialog from the tree leaves the page with `aria-hidden` and hides it from screen readers.
 - Check that everything works with the keyboard and that focus returns to the button that opened a dialog.
+
+## Sources
+
+- [Fluent 2 design system](https://fluent2.microsoft.design/)
+- [Fluent UI repository](https://github.com/microsoft/fluentui)

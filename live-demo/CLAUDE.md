@@ -8,7 +8,7 @@ Demo project: .NET 10 API, SQL Server and a React UI. Only the specs exist at th
 - `frontend/`: React, TypeScript, Fluent UI and Playwright.
 
 ## Commands
-- Database: `docker compose up -d --wait` (needs `.env`, see `.env.example`)
+- Database: already running when you start with `./start.sh`, which also sets `ConnectionStrings__Products`
 - API: `dotnet run --project backend/src/Products.Api`
 - API tests: `dotnet test` inside `backend/`
 - UI: `npm run dev` inside `frontend/`

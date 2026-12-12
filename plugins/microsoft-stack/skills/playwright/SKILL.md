@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Tests
 
@@ -31,3 +31,7 @@ If you cannot check something, say so in your report.
 
 - Read the error and the page snapshot first. A missing role or name is often a real accessibility bug.
 - Fix the application when the application is wrong. Do not weaken the test.
+
+## Sources
+
+- [Playwright best practices](https://playwright.dev/docs/best-practices)

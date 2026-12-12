@@ -27,45 +27,52 @@ The plugin connects to the Microsoft Learn MCP server, so agents can check curre
 
 ## Run the finished project
 
-You need the .NET 10 SDK, Node.js 22 or later, Docker and Google Chrome (for the UI tests).
+You need Docker, Node.js 22 or later and the .NET 10 SDK. Without the SDK, the script uses the official Docker image.
 
 ```bash
-cd finished-project
-cp .env.example .env
-docker compose up -d --wait
-
-# Use the password from your .env file
-dotnet user-secrets set "ConnectionStrings:Products" \
-  "Server=localhost,14333;Database=Products;User=sa;Password=<your password>;TrustServerCertificate=True" \
-  --project backend/src/Products.Api
-
-dotnet run --project backend/src/Products.Api   # http://localhost:5080/swagger
+./finished-project/start.sh
 ```
 
-In another terminal:
+It creates `.env` from `.env.example` and starts everything:
 
-```bash
-cd finished-project/frontend
-npm install
-npm run dev                                     # http://localhost:5173
-```
+- UI: http://localhost:5173
+- Swagger: http://localhost:5080/swagger
 
 Tests:
 
 ```bash
 (cd finished-project/backend && dotnet test)
-(cd finished-project/frontend && npm run test:e2e)
+(cd finished-project/frontend && npm run test:e2e)   # needs the app running and Google Chrome
 ```
 
 ## Try the live demo
 
 ```bash
-cd live-demo
-cp .env.example .env
-claude --plugin-dir ../plugins/microsoft-stack
+./live-demo/start.sh
 ```
 
-Then run `/microsoft-stack:net-developer specs/backend.md`.
+It starts SQL Server and opens Claude Code with the local plugin. Then run:
+
+```
+/microsoft-stack:net-developer specs/backend.md
+```
+
+## Where the practices come from
+
+The skills in this repository are our own short summaries. Each one ends with the official pages it is based on, mostly from Microsoft Learn.
+
+The .NET team also publishes its own skills. They go deeper, and this plugin uses them when they are installed:
+
+```
+/plugin marketplace add dotnet/skills
+/plugin install dotnet-aspnetcore@dotnet-agent-skills
+/plugin install dotnet-data@dotnet-agent-skills
+/plugin install dotnet-test@dotnet-agent-skills
+```
+
+## Other AI tools
+
+`SKILL.md` is an [open standard](https://agentskills.io), so you can copy the `skills/` folders to other tools, such as GitHub Copilot, Codex or Gemini CLI. Agents and commands use a different format in each tool and need changes.
 
 ## Official Microsoft resources
 

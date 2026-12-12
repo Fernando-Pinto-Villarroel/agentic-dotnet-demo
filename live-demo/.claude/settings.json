@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "Bash(dotnet test:*)",
+      "Bash(dotnet run:*)",
+      "Bash(dotnet new:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet list:*)",
+      "Bash(dotnet package:*)",
+      "Bash(dotnet ef migrations:*)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(docker compose ps:*)",
+      "Bash(docker --version)",
+      "Bash(dotnet tool restore)",
+      "Bash(dotnet --version)",
+      "Bash(docker ps:*)",
+      "Bash(mkdir:*)",
+      "Bash(ls:*)",
+      "Bash(curl -s http://localhost:5080/:*)",
+      "mcp__plugin_microsoft-stack_microsoft-learn"
+    ],
+    "deny": ["Read(./.env)"]
+  }
+}

@@ -7,7 +7,7 @@ public sealed record ProductResponse(int Id, string Name, string Category, decim
 public sealed record ProductRequest(
     [Required, StringLength(100, MinimumLength = 2), RegularExpression(ProductRequest.TrimmedText, ErrorMessage = ProductRequest.TrimmedTextError)] string Name,
     [Required, StringLength(50, MinimumLength = 2), RegularExpression(ProductRequest.TrimmedText, ErrorMessage = ProductRequest.TrimmedTextError)] string Category,
-    [Range(typeof(decimal), "0.01", "1000000", ParseLimitsInInvariantCulture = true, ConvertValueInInvariantCulture = true)] decimal Price,
+    [Range(typeof(decimal), "0.01", "1000000", ParseLimitsInInvariantCulture = true, ConvertValueInInvariantCulture = true), MaxDecimals(2)] decimal Price,
     [Range(0, int.MaxValue)] int Stock)
 {
     // Spaces at the start and the end are removed on save, so they do not count.

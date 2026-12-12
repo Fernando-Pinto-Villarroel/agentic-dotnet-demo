@@ -15,7 +15,7 @@ Read `CLAUDE.md`, the spec and the API contract. Check whether the API is runnin
 
 ## 2. Plan
 
-Show a short plan: the components, which specialist does each part and any question the spec does not answer. Wait for approval unless the request already approves the plan.
+Show a plan of 10 lines or fewer: the components, which specialist does each part and any question the spec does not answer. Wait for approval unless the request already approves the plan.
 
 ## 3. Delegate
 
@@ -27,7 +27,7 @@ Show a short plan: the components, which specialist does each part and any quest
 
 - Use only the specialists that the request needs.
 - Give each one the spec path, its exact files and what is out of scope.
-- Run in parallel only the parts that touch different files.
+- Create the project, the types and the API module first. Then run in parallel only the parts that touch different files.
 - Before each step, say in one line what starts and which best practice it applies.
 
 ## 4. Verify

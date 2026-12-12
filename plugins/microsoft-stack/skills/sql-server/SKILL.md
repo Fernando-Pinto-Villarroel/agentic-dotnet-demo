@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Schema
 
@@ -34,3 +34,8 @@ If you cannot check something, say so in your report.
 - Give the application its own login with the minimum permissions. Use `sa` only on a local machine.
 - In Docker, publish the port on `127.0.0.1`, read the password from `.env` and add a health check.
 - Use `TrustServerCertificate=True` only in local development.
+
+## Sources
+
+- [SQL injection](https://learn.microsoft.com/en-us/sql/relational-databases/security/sql-injection)
+- [float and real are approximate](https://learn.microsoft.com/en-us/sql/t-sql/data-types/float-and-real-transact-sql)

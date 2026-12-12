@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Project
 
@@ -42,3 +42,14 @@ If you cannot check something, say so in your report.
 
 - Keep secrets out of the repository: user secrets or environment variables locally, a secret store in production.
 - Allow only known origins in CORS.
+
+## Official skill from the .NET team
+
+If `dotnet-aspnetcore:dotnet-webapi` is installed, load it too. It goes into more detail. When it disagrees with this skill, follow it, unless the project spec says otherwise.
+
+## Sources
+
+- [ASP.NET Core best practices](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/best-practices)
+- [Minimal APIs](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis)
+- [Keep secrets out of code](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets)
+- [.NET support policy](https://dotnet.microsoft.com/en-us/platform/support/policy)

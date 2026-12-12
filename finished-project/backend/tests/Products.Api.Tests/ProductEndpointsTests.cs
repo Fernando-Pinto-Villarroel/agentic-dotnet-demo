@@ -82,6 +82,17 @@ public sealed class ProductEndpointsTests : IDisposable
     }
 
     [TestMethod]
+    public async Task Create_WithMoreThanTwoDecimals_ReturnsValidationProblem()
+    {
+        var response = await _client.PostAsJsonAsync("/api/products", ValidProduct with { Price = 1.999m }, Token);
+
+        Assert.AreEqual(HttpStatusCode.BadRequest, response.StatusCode);
+        var problem = await response.Content.ReadFromJsonAsync<ValidationProblemDetails>(Token);
+        Assert.IsNotNull(problem);
+        Assert.Contains("Price", problem.Errors.Keys);
+    }
+
+    [TestMethod]
     public async Task Update_ChangesProduct()
     {
         var response = await _client.PutAsJsonAsync("/api/products/1", ValidProduct, Token);

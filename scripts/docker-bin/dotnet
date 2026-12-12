@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Runs `dotnet` from the official .NET 10 SDK image, for machines without the SDK.
+set -euo pipefail
+
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/agentic-dotnet-demo"
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+mkdir -p "$cache"
+
+# Pass the app settings from this shell to the container.
+env_args=()
+while IFS='=' read -r name _; do
+  env_args+=(--env "$name")
+done < <(env | grep -E '^(ConnectionStrings__|ASPNETCORE_|DOTNET_ENVIRONMENT)' || true)
+
+name_args=()
+if [ -n "${DOTNET_CONTAINER_NAME:-}" ]; then
+  name_args=(--name "$DOTNET_CONTAINER_NAME")
+fi
+
+exec docker run --rm --init --network host "${name_args[@]}" \
+  --user "$(id -u):$(id -g)" \
+  --volume "$root:$root" --workdir "$PWD" \
+  --volume "$cache:/cache" \
+  --env HOME=/cache --env DOTNET_CLI_HOME=/cache \
+  --env DOTNET_NOLOGO=1 --env DOTNET_CLI_TELEMETRY_OPTOUT=1 \
+  --env PATH=/cache/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+  "${env_args[@]}" \
+  mcr.microsoft.com/dotnet/sdk:10.0 dotnet "$@"

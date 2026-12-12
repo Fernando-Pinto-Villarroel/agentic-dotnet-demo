@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Types
 
@@ -38,3 +38,9 @@ If you cannot check something, say so in your report.
 ## Before you finish
 
 - Run the type check and the production build.
+
+## Sources
+
+- [You might not need an effect](https://react.dev/learn/you-might-not-need-an-effect)
+- [TypeScript strict mode](https://www.typescriptlang.org/tsconfig/#strict)
+- [Vite server proxy](https://vite.dev/config/server-options)

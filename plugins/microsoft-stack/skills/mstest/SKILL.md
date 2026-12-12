@@ -13,7 +13,7 @@ What you remember can be out of date. Before you choose a version, a package or 
 2. Confirm that the version is still supported.
 3. Check that the package is maintained and has no known vulnerabilities.
 
-If you cannot check something, say so in your report.
+Keep it short: one or two searches for what can change the result. If you cannot check something, say so in your report.
 
 ## Tests
 
@@ -35,3 +35,13 @@ If you cannot check something, say so in your report.
 - Run `dotnet test` and report the real result.
 - Break the code once to confirm that an important test can fail.
 - Never change a correct test only to make it pass.
+
+## Official skill from the .NET team
+
+If `dotnet-test:test-authoring` is installed, load it too. It goes into more detail. When it disagrees with this skill, follow it, unless the project spec says otherwise.
+
+## Sources
+
+- [Write tests with MSTest](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-mstest-writing-tests)
+- [Unit testing best practices](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
+- [EF Core testing strategy](https://learn.microsoft.com/en-us/ef/core/testing/choosing-a-testing-strategy)
