@@ -19,7 +19,7 @@
       "Bash(docker ps:*)",
       "Bash(mkdir:*)",
       "Bash(ls:*)",
-      "Bash(curl -s http://localhost:5080/:*)",
+      "Bash(curl -s http://localhost:5090/:*)",
       "mcp__plugin_microsoft-stack_microsoft-learn"
     ],
     "deny": ["Read(./.env)"]

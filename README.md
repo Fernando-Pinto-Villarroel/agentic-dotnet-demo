@@ -51,7 +51,7 @@ Tests:
 ./live-demo/start.sh
 ```
 
-It starts SQL Server and opens Claude Code with the local plugin. Then run:
+It starts SQL Server and opens Claude Code with the local plugin. It uses other ports (5090 and 5174), so the finished project can run at the same time. Then run:
 
 ```
 /microsoft-stack:net-developer specs/backend.md

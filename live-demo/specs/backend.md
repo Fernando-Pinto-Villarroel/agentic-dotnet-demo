@@ -33,7 +33,7 @@ A REST API to manage a product catalog. It is the backend for the UI in `specs/f
 - Spaces around `name` and `category` are removed and do not count for the length.
 - Validation errors use the standard Problem Details format.
 - The connection string comes from configuration (`ConnectionStrings:Products`), never from source code.
-- The API listens on `http://localhost:5080` and allows the UI at `http://localhost:5173`.
+- The API listens on `http://localhost:5090` and allows the UI at `http://localhost:5174`.
 - Seed three sample products so the UI is not empty.
 
 ## Out of scope
