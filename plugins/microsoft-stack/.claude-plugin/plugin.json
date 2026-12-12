@@ -1,0 +1,7 @@
+{
+  "name": "microsoft-stack",
+  "version": "1.0.0",
+  "description": "Best practices for .NET 10, EF Core, SQL Server, MSTest, React, Fluent UI and Playwright.",
+  "author": { "name": "Fernando Pinto Villarroel" },
+  "license": "MIT"
+}

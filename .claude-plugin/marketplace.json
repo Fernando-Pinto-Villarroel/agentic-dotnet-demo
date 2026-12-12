@@ -1,0 +1,12 @@
+{
+  "name": "agentic-dotnet",
+  "owner": { "name": "Fernando Pinto Villarroel" },
+  "description": "Agents, skills and commands to build with Microsoft technologies.",
+  "plugins": [
+    {
+      "name": "microsoft-stack",
+      "source": "./plugins/microsoft-stack",
+      "description": "Best practices for .NET 10, EF Core, SQL Server, MSTest, React, Fluent UI and Playwright."
+    }
+  ]
+}

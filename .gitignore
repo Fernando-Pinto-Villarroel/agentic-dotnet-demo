@@ -1,0 +1,11 @@
+bin/
+obj/
+TestResults/
+node_modules/
+dist/
+test-results/
+playwright-report/
+.env
+.vs/
+*.user
+.claude/settings.local.json
